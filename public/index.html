@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Messenger</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <div class="topbar">Messenger</div>
+
+      <div id="chat"></div>
+
+      <div class="bottom">
+        <input id="name" placeholder="Имя" />
+
+        <input id="input" placeholder="Сообщение" />
+
+        <button id="send">➤</button>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
